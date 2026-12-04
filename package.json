@@ -2,11 +2,32 @@
   "name": "dsh-chaoxing",
   "version": "0.1.0",
   "description": "学习通自动刷课：自带调试浏览器 + 只点不播 + 按时长切节",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yun1819/dsh-chaoxing.git"
+  },
+  "homepage": "https://github.com/yun1819/dsh-chaoxing",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "chaoxing",
+    "学习通"
+  ],
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js"
   },
+  "files": [
+    "lib",
+    "locale",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "install.cmd",
+    "install.ps1"
+  ],
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
