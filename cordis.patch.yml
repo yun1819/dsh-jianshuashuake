@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-chaoxing
+      name: dsh-chaoxing
+      config:
+        port: 9222
+        maxMinutes: 200
