@@ -1,4 +1,4 @@
-# dsh-chaoxing
+# dsh-jianshuashuake
 
 给 DeepSeek Harness（DSH）的学习通刷课插件。
 
@@ -31,13 +31,13 @@
 把这句话发给你的 DSH：
 
 ```
-帮我装 dsh-chaoxing 这个插件
+帮我装 dsh-jianshuashuake 这个插件
 ```
 
 或者自己在终端里：
 
 ```
-dsh plugin install dsh-chaoxing
+dsh plugin install dsh-jianshuashuake
 ```
 
 装完重启 DSH，侧边栏就有「学习通刷课」。
@@ -55,15 +55,15 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 手动装（如果脚本也跑不通）：
 
 1. 把解压出来的这些文件和文件夹放进
-   `C:\Users\<你>\.dsh\profiles\<profile>\node_modules\dsh-chaoxing\`
-   （macOS / Linux 是 `~/.dsh/profiles/<profile>/node_modules/dsh-chaoxing/`）
+   `C:\Users\<你>\.dsh\profiles\<profile>\node_modules\dsh-jianshuashuake\`
+   （macOS / Linux 是 `~/.dsh/profiles/<profile>/node_modules/dsh-jianshuashuake/`）
 
 2. 打开同一个 profile 下的 `cordis.patch.yml`，在**文件末尾**加：
 
 ```yaml
 - insert:
-    - id: dsh-chaoxing
-      name: dsh-chaoxing
+    - id: dsh-jianshuashuake
+      name: dsh-jianshuashuake
       config:
         port: 9222
         maxMinutes: 200

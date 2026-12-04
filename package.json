@@ -1,13 +1,13 @@
 {
-  "name": "dsh-chaoxing",
+  "name": "dsh-jianshuashuake",
   "version": "0.1.0",
   "description": "学习通自动刷课：自带调试浏览器 + 只点不播 + 按时长切节",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yun1819/dsh-chaoxing.git"
+    "url": "git+https://github.com/yun1819/dsh-jianshuashuake.git"
   },
-  "homepage": "https://github.com/yun1819/dsh-chaoxing",
+  "homepage": "https://github.com/yun1819/dsh-jianshuashuake",
   "keywords": [
     "dsh",
     "dsh-plugin",
