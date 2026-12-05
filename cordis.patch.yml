@@ -3,4 +3,4 @@
       name: dsh-jianshuashuake
       config:
         port: 9222
-        maxMinutes: 200
+        maxMinutes: 300
